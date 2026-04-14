@@ -1,0 +1,43 @@
+1) se tiene que entender que la clase mascota es la clase padre
+// tal que este "hereda" parametros del Constructor y metodos a sus
+// clases hijas (Perro y Gato) utilizando la palabra "extends" como
+//prueba de ello:
+
+    public class Perro extends Mascota{
+
+    public class Gato extends Mascota {
+
+
+2) la clase Perro y Gato toma "prestado" de Mascota los parametros de
+// nombre y edad en su constructor, utilizando como primera palabra
+// clave "super" como:
+        public (Perro o Gato)(String nombre, int edad, String raza){
+                super(nombre, edad);
+                .
+                .
+// al igual que en sus metodos estas clases heredan los metodos de
+// Mascota de "hacerSonido y mostrarInfo" utilizando @Override y como
+// primera palabra del metodo super.
+
+    Perro:
+        @Override
+            public void hacerSonido(){
+                super.hacerSonido();
+                System.out.println("Woof!!");
+            }
+            @Override
+            public void mostrarInfo(){
+                super.mostrarInfo();
+                System.out.println("Raza: " + raza);
+            }
+    Gato:
+        @Override
+            public void hacerSonido(){
+                super.hacerSonido();
+                System.out.println("Meow!!");
+            }
+            @Override
+            public void mostrarInfo(){
+                super.mostrarInfo();
+                System.out.println("EsDelinterior: "+esDelInterior);
+            }
